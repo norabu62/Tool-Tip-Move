@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35993635/README.md)
 # TooltipMove
 
 A tiny World of Warcraft **1.12** addon (Turtle WoW / OctoWoW) that lets you move the default tooltip.
