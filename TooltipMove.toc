@@ -1,0 +1,7 @@
+## Interface: 11200
+## Title: TooltipMove
+## Notes: Move and reposition the default tooltip. Type /ttm in chat to use it.
+## Version: 1.0.0
+## SavedVariables: TooltipMoveDB
+
+TooltipMove.lua
